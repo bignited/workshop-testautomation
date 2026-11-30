@@ -1,0 +1,35 @@
+node_modules/
+coverage/
+reports/
+.stryker-tmp/
+test-results/
+playwright-report/
+pacts/
+*.log
+TRAINER.md
+
+# Lab solutions: ignored until that lab is done.
+# Release one with:  npm run release-solution -- <lab number>
+# That uncomments its "!" line below, commits it and pushes. Lab 4 has no solution files.
+solutions/*
+
+# Lab 1 - test doubles
+# !solutions/e2e/
+# Lab 2 - mutation testing
+# !solutions/unit/
+# Lab 3 - property-based testing
+# !solutions/prop/
+# Lab 5 - pairwise testing
+# !solutions/combinatorial/
+# Lab 6 - metamorphic testing
+# !solutions/metamorphic/
+# Lab 7 - differential testing
+# !solutions/differential/
+# Lab 8 - approval testing
+# !solutions/approval/
+# Lab 9 - contract testing
+# !solutions/contract/
+# Lab 10 - model-based testing
+# !solutions/model/
+# Lab 11 - chaos engineering
+# !solutions/chaos/

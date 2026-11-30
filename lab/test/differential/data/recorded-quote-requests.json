@@ -1,0 +1,452 @@
+[
+  {
+    "caseId": "Q-001",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-DOCK",
+          "qty": 3,
+          "unitPriceCents": 129900
+        },
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 1,
+          "unitPriceCents": 333
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-002",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-MOUSE",
+          "qty": 10,
+          "unitPriceCents": 1999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-003",
+    "body": {
+      "customerType": "Member",
+      "lines": [
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 1,
+          "unitPriceCents": 6999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-004",
+    "body": {
+      "customerType": "Member",
+      "lines": [
+        {
+          "sku": "SKU-DOCK",
+          "qty": 1,
+          "unitPriceCents": 24900
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-005",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 1,
+          "unitPriceCents": 2999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-006",
+    "body": {
+      "customerType": "Guest",
+      "lines": [
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 10,
+          "unitPriceCents": 24900
+        },
+        {
+          "sku": "SKU-SLEEVE",
+          "qty": 1,
+          "unitPriceCents": 2999
+        },
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 10,
+          "unitPriceCents": 333
+        },
+        {
+          "sku": "SKU-DOCK",
+          "qty": 2,
+          "unitPriceCents": 6999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-007",
+    "body": {
+      "customerType": "Member",
+      "lines": [
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 10,
+          "unitPriceCents": 4999
+        },
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 100,
+          "unitPriceCents": 129900
+        },
+        {
+          "sku": "SKU-DOCK",
+          "qty": 1,
+          "unitPriceCents": 24900
+        },
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 12,
+          "unitPriceCents": 2999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-008",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 12,
+          "unitPriceCents": 1999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-009",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 1,
+          "unitPriceCents": 6999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-010",
+    "body": {
+      "customerType": "Guest",
+      "lines": [
+        {
+          "sku": "SKU-SLEEVE",
+          "qty": 100,
+          "unitPriceCents": 4999
+        },
+        {
+          "sku": "SKU-SLEEVE",
+          "qty": 10,
+          "unitPriceCents": 6999
+        },
+        {
+          "sku": "SKU-MOUSE",
+          "qty": 2,
+          "unitPriceCents": 2999
+        },
+        {
+          "sku": "SKU-DOCK",
+          "qty": 12,
+          "unitPriceCents": 333
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-011",
+    "body": {
+      "customerType": "Member",
+      "lines": [
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 2,
+          "unitPriceCents": 24900
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-012",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-MONITOR",
+          "qty": 3,
+          "unitPriceCents": 4999
+        },
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 1,
+          "unitPriceCents": 1999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-013",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-DOCK",
+          "qty": 100,
+          "unitPriceCents": 4999
+        },
+        {
+          "sku": "SKU-DOCK",
+          "qty": 3,
+          "unitPriceCents": 6999
+        },
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 12,
+          "unitPriceCents": 1999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-014",
+    "body": {
+      "customerType": "Member",
+      "lines": [
+        {
+          "sku": "SKU-MOUSE",
+          "qty": 2,
+          "unitPriceCents": 129900
+        },
+        {
+          "sku": "SKU-MOUSE",
+          "qty": 10,
+          "unitPriceCents": 6999
+        },
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 100,
+          "unitPriceCents": 6999
+        },
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 100,
+          "unitPriceCents": 1999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-015",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-MONITOR",
+          "qty": 12,
+          "unitPriceCents": 1999
+        },
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 12,
+          "unitPriceCents": 129900
+        },
+        {
+          "sku": "SKU-MOUSE",
+          "qty": 12,
+          "unitPriceCents": 24900
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-016",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-MOUSE",
+          "qty": 12,
+          "unitPriceCents": 6999
+        },
+        {
+          "sku": "SKU-MONITOR",
+          "qty": 2,
+          "unitPriceCents": 1999
+        },
+        {
+          "sku": "SKU-SLEEVE",
+          "qty": 2,
+          "unitPriceCents": 2999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-017",
+    "body": {
+      "customerType": "Member",
+      "lines": [
+        {
+          "sku": "SKU-SLEEVE",
+          "qty": 1,
+          "unitPriceCents": 2999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-018",
+    "body": {
+      "customerType": "Member",
+      "lines": [
+        {
+          "sku": "SKU-MONITOR",
+          "qty": 1,
+          "unitPriceCents": 6999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-019",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 1,
+          "unitPriceCents": 6999
+        },
+        {
+          "sku": "SKU-SLEEVE",
+          "qty": 10,
+          "unitPriceCents": 4999
+        },
+        {
+          "sku": "SKU-DOCK",
+          "qty": 100,
+          "unitPriceCents": 6999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-020",
+    "body": {
+      "customerType": "Guest",
+      "lines": [
+        {
+          "sku": "SKU-MONITOR",
+          "qty": 3,
+          "unitPriceCents": 4999
+        },
+        {
+          "sku": "SKU-MONITOR",
+          "qty": 3,
+          "unitPriceCents": 2999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-021",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-DOCK",
+          "qty": 1,
+          "unitPriceCents": 2999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-022",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-LAPTOP",
+          "qty": 3,
+          "unitPriceCents": 333
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-023",
+    "body": {
+      "customerType": "Guest",
+      "lines": [
+        {
+          "sku": "SKU-MOUSE",
+          "qty": 2,
+          "unitPriceCents": 1999
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-024",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 2,
+          "unitPriceCents": 24900
+        },
+        {
+          "sku": "SKU-CHARGER",
+          "qty": 2,
+          "unitPriceCents": 2999
+        },
+        {
+          "sku": "SKU-MONITOR",
+          "qty": 100,
+          "unitPriceCents": 24900
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "Q-025",
+    "body": {
+      "customerType": "Business",
+      "lines": [
+        {
+          "sku": "SKU-SLEEVE",
+          "qty": 100,
+          "unitPriceCents": 333
+        }
+      ]
+    }
+  }
+]

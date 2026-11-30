@@ -1,0 +1,9 @@
+{
+  "request": { "method": "POST", "url": "/charges" },
+  "response": {
+    "status": 201,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": { "id": "ch_{{randomValue length=10 type='ALPHANUMERIC'}}", "status": "succeeded" },
+    "transformers": ["response-template"]
+  }
+}

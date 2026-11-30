@@ -1,0 +1,7 @@
+Language:  NL, FR, EN
+Customer:  Guest, Registered, Business
+Payment:   Card, Bancontact, PayPal, Invoice
+Delivery:  Home, PickupPoint, Store
+
+IF [Customer] = "Guest" THEN [Payment] <> "Invoice";
+IF [Delivery] = "Store" THEN [Payment] <> "PayPal";

@@ -1,0 +1,17 @@
+# Lab 11 (chaos). Start with: npm run chaos:up
+#
+#   app (on your machine, port 3100)  --->  toxiproxy :21212  --->  payment-stub (WireMock)
+#
+services:
+  toxiproxy:
+    image: ghcr.io/shopify/toxiproxy:2.12.0
+    command: ["-host=0.0.0.0", "-config=/config/toxiproxy.json"]
+    volumes: ["./test/chaos/toxiproxy.json:/config/toxiproxy.json:ro"]
+    ports:
+      - "8474:8474"     # Toxiproxy control API
+      - "21212:21212"   # the proxied payment provider
+  payment-stub:
+    image: wiremock/wiremock:3.13.1
+    volumes: ["./test/chaos/wiremock:/home/wiremock:ro"]
+    ports:
+      - "8081:8080"     # WireMock, including its admin API for assertions

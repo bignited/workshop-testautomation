@@ -1,0 +1,44 @@
+{
+  "name": "beyond-the-happy-path-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exercise repository for the 'Beyond the Happy Path' test automation workshop",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/app/server.ts",
+    "start:legacy": "tsx src/legacy/server.ts",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:mutation": "stryker run",
+    "test:e2e": "playwright test --project=api --project=ui",
+    "test:chaos": "CHAOS=1 playwright test --project=chaos",
+    "chaos:up": "docker compose -f docker-compose.test.yml up -d",
+    "chaos:down": "docker compose -f docker-compose.test.yml down",
+    "pict": "pict test/combinatorial/checkout.pict > test/combinatorial/checkout.tsv",
+    "solutions": "SOLUTIONS=1 vitest run",
+    "solutions:e2e": "SOLUTIONS=1 playwright test --project=api --project=ui",
+    "solutions:chaos": "SOLUTIONS=1 CHAOS=1 playwright test --project=chaos",
+    "pairs": "node tools/allpairs.mjs test/combinatorial/checkout.pict > test/combinatorial/checkout.tsv",
+    "release-solution": "node tools/release-solution.mjs"
+  },
+  "devDependencies": {
+    "@fast-check/vitest": "^0.5.0",
+    "@pact-foundation/pact": "^17.1.4",
+    "@playwright/test": "^1.65.1",
+    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/vitest-runner": "^10.1.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "@vitest/coverage-v8": "^5.1.0",
+    "fast-check": "^4.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

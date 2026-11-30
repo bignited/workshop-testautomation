@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Webshop - Cart</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+    fieldset { margin-bottom: 1rem; }
+    .hidden { display: none; }
+    [data-testid="order-confirmed"] { color: #126b2f; font-weight: bold; }
+    [role="alert"] { color: #b00020; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Cart</h1>
+  <p id="summary"></p>
+
+  <fieldset>
+    <legend id="l-customer">Customer</legend>
+    <select id="customer" name="customer">
+      <option value="Guest">Guest</option>
+      <option value="Registered">Registered</option>
+      <option value="Business">Business</option>
+    </select>
+  </fieldset>
+
+  <fieldset>
+    <legend id="l-delivery">Delivery</legend>
+    <label><input type="radio" name="delivery" value="Home" checked> Home</label>
+    <label><input type="radio" name="delivery" value="PickupPoint"> Pickup point</label>
+    <label><input type="radio" name="delivery" value="Store"> Store</label>
+  </fieldset>
+
+  <fieldset>
+    <legend id="l-payment">Payment</legend>
+    <label><input type="radio" name="payment" value="Card" checked> Card</label>
+    <label><input type="radio" name="payment" value="Bancontact"> Bancontact</label>
+    <label><input type="radio" name="payment" value="PayPal"> PayPal</label>
+    <label id="invoice-option" class="hidden"><input type="radio" name="payment" value="Invoice"> Invoice</label>
+  </fieldset>
+
+  <button id="pay" type="button">Pay</button>
+  <p id="status"></p>
+
+  <script>
+    const T = {
+      en: { title: "Cart", pay: "Pay", busy: "Processing your payment...", ok: "Thank you! Your order is confirmed.", err: "Payment failed" },
+      nl: { title: "Winkelmandje", pay: "Betalen", busy: "Je betaling wordt verwerkt...", ok: "Bedankt! Je bestelling is bevestigd.", err: "Betaling mislukt" },
+      fr: { title: "Panier", pay: "Payer", busy: "Paiement en cours...", ok: "Merci ! Votre commande est confirmée.", err: "Le paiement a échoué" },
+    };
+    const FIXTURES = { "two-items": { items: 2, amountCents: 4998 }, "one-item": { items: 1, amountCents: 1999 } };
+
+    const lang = location.pathname.split("/")[1];
+    const t = T[lang];
+    const fixture = FIXTURES[new URLSearchParams(location.search).get("fixture") ?? "two-items"];
+
+    document.documentElement.lang = lang;
+    document.getElementById("title").textContent = t.title;
+    document.getElementById("pay").textContent = t.pay;
+    document.getElementById("summary").textContent = `${fixture.items} items, € ${(fixture.amountCents / 100).toFixed(2)}`;
+
+    const customer = document.getElementById("customer");
+    customer.addEventListener("change", () => {
+      document.getElementById("invoice-option").classList.toggle("hidden", customer.value === "Guest");
+    });
+
+    document.getElementById("pay").addEventListener("click", async () => {
+      const status = document.getElementById("status");
+      status.removeAttribute("role");
+      status.removeAttribute("data-testid");
+      status.textContent = t.busy;
+
+      const body = {
+        lang,
+        customer: customer.value,
+        delivery: document.querySelector("input[name=delivery]:checked").value,
+        payment: document.querySelector("input[name=payment]:checked").value,
+        amountCents: fixture.amountCents,
+      };
+      const res = await fetch("/api/pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+
+      if (res.ok) {
+        status.textContent = t.ok;
+        status.dataset.testid = "order-confirmed";
+      } else {
+        const { error } = await res.json().catch(() => ({ error: res.statusText }));
+        status.textContent = `${t.err}: ${error}`;
+        status.setAttribute("role", "alert");
+        status.dataset.testid = "payment-error";
+      }
+    });
+  </script>
+</body>
+</html>
