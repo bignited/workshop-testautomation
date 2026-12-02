@@ -18,7 +18,7 @@ solutions/*
 # Lab 2 - mutation testing
 !solutions/unit/
 # Lab 3 - property-based testing
-# !solutions/prop/
+!solutions/prop/
 # Lab 5 - pairwise testing
 # !solutions/combinatorial/
 # Lab 6 - metamorphic testing
