@@ -22,7 +22,7 @@ solutions/*
 # Lab 5 - pairwise testing
 !solutions/combinatorial/
 # Lab 6 - metamorphic testing
-# !solutions/metamorphic/
+!solutions/metamorphic/
 # Lab 7 - differential testing
 # !solutions/differential/
 # Lab 8 - approval testing
