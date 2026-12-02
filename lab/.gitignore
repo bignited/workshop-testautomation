@@ -16,7 +16,7 @@ solutions/*
 # Lab 1 - test doubles
 !solutions/e2e/
 # Lab 2 - mutation testing
-# !solutions/unit/
+!solutions/unit/
 # Lab 3 - property-based testing
 # !solutions/prop/
 # Lab 5 - pairwise testing
