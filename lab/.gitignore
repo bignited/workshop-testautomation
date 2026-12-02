@@ -24,7 +24,7 @@ solutions/*
 # Lab 6 - metamorphic testing
 !solutions/metamorphic/
 # Lab 7 - differential testing
-# !solutions/differential/
+!solutions/differential/
 # Lab 8 - approval testing
 # !solutions/approval/
 # Lab 9 - contract testing
