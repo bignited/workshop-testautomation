@@ -30,6 +30,6 @@ solutions/*
 # Lab 9 - contract testing
 !solutions/contract/
 # Lab 10 - model-based testing
-# !solutions/model/
+!solutions/model/
 # Lab 11 - chaos engineering
 # !solutions/chaos/
