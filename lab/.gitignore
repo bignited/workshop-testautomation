@@ -32,4 +32,4 @@ solutions/*
 # Lab 10 - model-based testing
 !solutions/model/
 # Lab 11 - chaos engineering
-# !solutions/chaos/
+!solutions/chaos/
