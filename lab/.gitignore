@@ -26,7 +26,7 @@ solutions/*
 # Lab 7 - differential testing
 !solutions/differential/
 # Lab 8 - approval testing
-# !solutions/approval/
+!solutions/approval/
 # Lab 9 - contract testing
 # !solutions/contract/
 # Lab 10 - model-based testing

@@ -1,0 +1,12 @@
+INVOICE INV-<n>
+Issued:   <timestamp>
+Ref:      <uuid>
+Customer: Ada Lovelace
+
+ThinkPad T14                     1 x   € 1.299,00 =   € 1.299,00
+USB-C Charger 65W                2 x      € 49,99 =      € 99,98
+Laptop sleeve 14 inch            1 x      € 29,99 =      € 29,99
+
+Subtotal                                               € 1.428,97
+VAT (21%)                                                € 300,08
+Total                                                  € 1.729,05
